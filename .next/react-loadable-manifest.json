@@ -1,0 +1,18 @@
+{
+  "..\\node_modules\\@react-three\\drei\\core\\VideoTexture.js -> hls.js": {
+    "id": null,
+    "files": []
+  },
+  "..\\node_modules\\@react-three\\drei\\web\\FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": null,
+    "files": []
+  },
+  "components\\sections\\HeroSection.tsx -> ../3d/SambraniCup": {
+    "id": 1046,
+    "files": [
+      "static/chunks/b536a0f1.83189bef3597bf19.js",
+      "static/chunks/99.11a1cd411da752b0.js",
+      "static/chunks/322.4f8959b1ac1bca92.js"
+    ]
+  }
+}
